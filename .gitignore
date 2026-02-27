@@ -1,0 +1,31 @@
+# Arquivos compilados em bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos de distribuição
+Python
+build/
+dist/
+*.egg-info/
+eggs/
+
+# Ambientes virtuais
+env/
+venv/
+ENV/
+.env
+.venv
+
+# Configurações locais e bancos de dados SQLite
+local_settings.py
+db.sqlite3
+
+# Configurações do PyCharm
+idea/
+vscode/
+
+# Outros arquivos temporários ou específicos de ferramentas
+*.spec
+*.pot
+*.mo

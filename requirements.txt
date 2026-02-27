@@ -1,0 +1,10 @@
+sqlalchemy
+psycopg2-binary
+python-dotenv
+presidio-analyzer
+presidio-anonymizer
+gliner
+torch
+google-genai
+
+# python -m spacy download pt_core_news_sm
